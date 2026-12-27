@@ -20,6 +20,7 @@
 #include "src/ui/shared/ui_theme.h"
 #include "src/ui/tabs/settings/settings_style.h"
 #include "src/ui/tabs/tiles/home_bar.h"
+#include "src/ui/ui_manager.h"
 
 namespace assist_card {
 namespace {
@@ -28,6 +29,11 @@ constexpr const char* kLogPrefix = "[Assist]";
 // The timer alert card's dim behind it.
 constexpr lv_opa_t kBackdropOpa = LV_OPA_60;
 constexpr uint32_t kFramePeriodMs = 40;
+// The flowing "running lights" palette (Siri-like): it scrolls across the
+// bars and around the microphone disc while Assist runs.
+constexpr uint32_t kFlowColors[] = {0x5AC8FA, 0x007AFF, 0x5856D6, 0xAF52DE,
+                                    0xFF2D55, 0xFF9500, 0xFFCC00, 0x34C759};
+constexpr int kFlowCount = sizeof(kFlowColors) / sizeof(kFlowColors[0]);
 // After the recording the Bridge sends what was heard, the answer and the
 // end; without any of them for this long the card goes.
 constexpr uint32_t kQuietCloseMs = 20000;
@@ -43,6 +49,7 @@ enum class Phase : uint8_t { Hidden, Listening, Thinking, Answer };
 struct Card {
   lv_obj_t* backdrop = nullptr;
   lv_obj_t* card = nullptr;
+  lv_obj_t* disc = nullptr;
   lv_obj_t* bars = nullptr;
   lv_obj_t* dots = nullptr;
   lv_timer_t* timer = nullptr;
@@ -106,11 +113,13 @@ void draw_bars(lv_event_t* e) {
   const int height = lv_area_get_height(&area);
   lv_draw_rect_dsc_t dsc;
   lv_draw_rect_dsc_init(&dsc);
-  dsc.bg_color = lv_color_hex(kAssistBlue);
   dsc.bg_opa = LV_OPA_COVER;
   dsc.radius = width / 2;
   const uint32_t now = lv_tick_get();
   for (int i = 0; i < kBarCount; ++i) {
+    // The running-lights colors scroll along the bars.
+    const int flow = (i + static_cast<int>(now / 60)) % kFlowCount;
+    dsc.bg_color = lv_color_hex(kFlowColors[flow]);
     const float swing = 0.25f + (bar_level(now, i) - 0.25f) * g_voice;
     const int bar = std::max(width, static_cast<int>(height * swing + 0.5f));
     lv_area_t a;
@@ -119,6 +128,43 @@ void draw_bars(lv_event_t* e) {
     a.y2 = area.y2;
     a.y1 = area.y2 - bar + 1;
     lv_draw_rect(layer, &dsc, &a);
+  }
+}
+
+// The Siri-like running ring around the microphone disc: eight colored
+// segments that rotate and brighten with the voice.
+void draw_ring(lv_event_t* e) {
+  lv_obj_t* obj = static_cast<lv_obj_t*>(lv_event_get_target(e));
+  lv_layer_t* layer = lv_event_get_layer(e);
+  lv_area_t area;
+  lv_obj_get_coords(obj, &area);
+  const int w = lv_area_get_width(&area);
+  const int h = lv_area_get_height(&area);
+  if (w <= 0 || h <= 0) return;
+  const uint32_t now = lv_tick_get();
+  const int cx = (area.x1 + area.x2) / 2;
+  const int cy = (area.y1 + area.y2) / 2;
+  const int outer = std::min(w, h) / 2;
+  const int ring_w = std::max(3, popup_layout::scale(5));
+  const int radius = outer - ring_w / 2 - popup_layout::scale(1);
+  if (radius <= ring_w) return;
+  const float spin = static_cast<float>(now) * (0.04f + g_voice * 0.10f);
+  const float pulse = 1.0f + g_voice * 0.05f;
+  lv_draw_arc_dsc_t dsc;
+  lv_draw_arc_dsc_init(&dsc);
+  dsc.width = ring_w;
+  dsc.opa = LV_OPA_COVER;
+  dsc.rounded = 1;
+  dsc.center.x = cx;
+  dsc.center.y = cy;
+  for (int seg = 0; seg < kFlowCount; ++seg) {
+    const float a0 = spin + seg * 45.0f + 3.0f;
+    dsc.start_angle = static_cast<lv_value_precise_t>(a0);
+    dsc.end_angle = static_cast<lv_value_precise_t>(a0 + 39.0f);
+    // The colors scroll too, so the ring reads as running lights.
+    dsc.color = lv_color_hex(kFlowColors[(seg + static_cast<int>(now / 80)) % kFlowCount]);
+    dsc.radius = static_cast<uint16_t>(radius * pulse);
+    lv_draw_arc(layer, &dsc);
   }
 }
 
@@ -155,6 +201,7 @@ void on_frame(lv_timer_t*) {
   g_voice += (target - g_voice) * (target > g_voice ? 0.5f : 0.15f);
   if (g_card.bars) lv_obj_invalidate(g_card.bars);
   if (g_card.dots) lv_obj_invalidate(g_card.dots);
+  if (g_card.disc) lv_obj_invalidate(g_card.disc);
 }
 
 // A tap anywhere, on the card or beside it: the card goes and the recording
@@ -170,7 +217,7 @@ void build() {
   lv_obj_remove_style_all(g_card.backdrop);
   lv_obj_set_size(g_card.backdrop, LV_PCT(100), LV_PCT(100));
   lv_obj_set_style_bg_color(g_card.backdrop, lv_color_hex(0x000000), 0);
-  lv_obj_set_style_bg_opa(g_card.backdrop, kBackdropOpa, 0);
+  lv_obj_set_style_bg_opa(g_card.backdrop, LV_OPA_TRANSP, 0);
   lv_obj_add_flag(g_card.backdrop, LV_OBJ_FLAG_CLICKABLE);
   lv_obj_remove_flag(g_card.backdrop, LV_OBJ_FLAG_SCROLLABLE);
   lv_obj_add_event_cb(g_card.backdrop, on_tap, LV_EVENT_CLICKED, nullptr);
@@ -203,7 +250,7 @@ void show(Phase phase) {
   const settings_style::Tone tone = settings_style::tone(tileDefaultBgColor(), kAssistBlue);
   lv_obj_set_size(card, card_w, card_h);
   lv_obj_set_style_bg_color(card, lv_color_hex(surface), 0);
-  lv_obj_set_style_bg_opa(card, LV_OPA_COVER, 0);
+  lv_obj_set_style_bg_opa(card, LV_OPA_80, 0);
   lv_obj_set_style_radius(card, head.disc / 2 + frame, 0);
   ui_surface_style::apply_global_tile_border(card);
 
@@ -213,6 +260,8 @@ void show(Phase phase) {
   lv_obj_set_style_radius(disc, LV_RADIUS_CIRCLE, 0);
   lv_obj_set_style_bg_color(disc, lv_color_hex(tone.disc), 0);
   lv_obj_set_style_bg_opa(disc, LV_OPA_COVER, 0);
+  g_card.disc = disc;
+  lv_obj_add_event_cb(disc, draw_ring, LV_EVENT_DRAW_MAIN, nullptr);
   lv_obj_t* mic = lv_label_create(disc);
   lv_label_set_text(mic, getMdiChar("microphone").c_str());
   if (FONT_MDI_ICONS) lv_obj_set_style_text_font(mic, FONT_MDI_ICONS, 0);
@@ -293,7 +342,13 @@ void show(Phase phase) {
       lv_obj_add_event_cb(g_card.dots, draw_dots, LV_EVENT_DRAW_MAIN, nullptr);
     }
   }
-  lv_obj_center(card);
+  // Embedded feel: a translucent strip above the nav bar; the page behind
+  // stays visible instead of a full-screen popup.
+  const int nav_h = head.disc + 2 * frame;
+  const int margin = popup_layout::scale(14);
+  int card_y = screen_h - card_h - nav_h - margin;
+  if (card_y < 0) card_y = (screen_h - card_h) / 2;
+  lv_obj_set_pos(card, (screen_w - card_w) / 2, card_y);
 
   if (!g_card.timer) g_card.timer = lv_timer_create(on_frame, kFramePeriodMs, nullptr);
   if (g_card.bars || g_card.dots) lv_timer_resume(g_card.timer);
@@ -432,9 +487,14 @@ void hide() {
   if (g_card.card) lv_obj_clean(g_card.card);
   g_card.bars = nullptr;
   g_card.dots = nullptr;
+  g_card.disc = nullptr;
+  const bool was_shown = g_phase != Phase::Hidden;
   g_phase = Phase::Hidden;
   g_said[0] = '\0';
   g_answer[0] = '\0';
+  // The card floats above the page: hiding it simply uncovers the page the
+  // conversation started on (the user asked to return there, not to Home).
+  (void)was_shown;
 }
 
 bool showing() { return g_phase != Phase::Hidden; }

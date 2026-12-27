@@ -5,8 +5,8 @@
 // For a quick manual switch, uncomment exactly one target below:
 //
 #if !defined(HOMETILES_CI_TARGET)
-#define DEVICE_WAVESHARE_4B
-// #define DEVICE_WAVESHARE_TOUCH_LCD_4_3
+// #define DEVICE_WAVESHARE_4B
+#define DEVICE_WAVESHARE_TOUCH_LCD_4_3
 // #define DEVICE_WAVESHARE_TOUCH_LCD_5
 // #define DEVICE_WAVESHARE_TOUCH_LCD_7
 // #define DEVICE_WAVESHARE_TOUCH_LCD_7B

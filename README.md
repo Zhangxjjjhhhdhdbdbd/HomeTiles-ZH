@@ -22,6 +22,46 @@ Lights, climate, sensors, energy, weather, cameras and more on a 4 to 10.1 inch 
 
 </div>
 
+---
+
+## 中文版说明（简体中文本地化）
+
+> 本仓库是 [**GalusPeres/HomeTiles**](https://github.com/GalusPeres/HomeTiles) 的**简体中文本地化版本**，基于上游 **v0.9.12**，严格遵循原项目 [MIT License](LICENSE)。
+>
+> 感谢原作者 **Sebastian Galus Peres（[@GalusPeres](https://github.com/GalusPeres)）** 的开源工作 🙏 —— 本仓库仅在上游基础上做中文化修改，所有核心功能与设计均来自原项目。
+
+### 与上游的差异（仅中文本地化相关）
+
+- **完整简体中文界面**：新增 zh-CN 语言包，菜单、设置页、提示、状态全部翻译为中文
+- **内置中文字体库**：Noto Sans SC 点阵字体，12 / 14 / 16 / 20 / 24 / 28 / 32 七档字号，约 1000 个常用汉字，覆盖界面文本与 Home Assistant 设备名
+- **语音条样式微调**：悬浮式流光玻璃条（跑马灯效果），点按可返回原页面
+- **中文显示修复**：修复 Home Assistant 下发文本中 `\uXXXX` 转义未解码导致的乱码（如空调风速模式）
+- **麦克风增益默认值调高**（42 dB），唤醒词识别更灵敏
+
+### 编译与刷入
+
+```bash
+# 依赖：arduino-cli + esp32 核心 4.0
+arduino-cli compile --fqbn "esp32:esp32:esp32p4:FlashSize=32M,PartitionScheme=app13M_data7M_32MB,PSRAM=enabled,ChipVariant=postv3" \
+  --build-property "compiler.cpp.extra_flags=-DLV_CONF_INCLUDE_SIMPLE -I<src目录>" \
+  --build-property "compiler.libraries.ldflags=-L<esp-tflite-micro路径>/lib/esp32p4 -lhometiles_tflm" \
+  <src目录>
+
+# 刷入（ESP32-P4，32MB Flash）
+python3 -m esptool --chip esp32p4 write_flash 0x8000 partitions.bin 0x10000 HomeTiles.ino.bin
+```
+
+也可直接下载 [Releases](../../releases) 里的编译产物。
+
+### 免责声明
+
+- 本仓库为个人使用的小型本地化修改，**非官方发布**；原版功能、更新与文档请认准[上游仓库](https://github.com/GalusPeres/HomeTiles)
+- 如遇与原版相关的问题，请优先到上游反馈
+- 本仓库与原作者无隶属关系；如有任何问题可联系原作者或开 Issue 说明
+
+---
+
+
 ## Features
 
 - **Runs on the panel itself.** The firmware draws the dashboard, no tablet and no browser on the wall.

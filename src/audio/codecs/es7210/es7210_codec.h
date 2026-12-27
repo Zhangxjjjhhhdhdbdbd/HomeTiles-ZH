@@ -36,7 +36,7 @@ esp_err_t probe(uint8_t address, Codec* codec, uint16_t* id_out);
 // Mic gain steps of the MIC1-4 gain registers (es7210_mic_gain_t): 0..10 =
 // 0..30 dB in 3 dB steps, then 33, 34.5, 36 and 37.5 dB.
 constexpr uint8_t kMaxGainStep = 14;
-constexpr uint8_t kDefaultGainStep = 10;  // 30 dB
+constexpr uint8_t kDefaultGainStep = 14;  // 42 dB: wake at conversational distance
 
 // Resets the ADC and configures 16-bit standard I2S slave capture at
 // sample_rate (MCLK = 256 x rate), mic bias 2.87 V and the mic gain step.

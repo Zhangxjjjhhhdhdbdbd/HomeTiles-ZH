@@ -14,6 +14,8 @@
 
 extern const lv_font_t ui_font_cyrillic_12;
 
+extern const lv_font_t ui_font_chinese_12;
+
 #include "src/fonts/glyph_cache.h"
 
 #ifndef UI_FONT_12
@@ -3289,7 +3291,7 @@ lv_font_t ui_font_12 = {
 #endif
     .dsc = &font_dsc,          /*The custom font data. Will be accessed by `get_glyph_bitmap/dsc` */
 #if LV_VERSION_CHECK(8, 2, 0) || LVGL_VERSION_MAJOR >= 9
-    .fallback = &ui_font_cyrillic_12,
+    .fallback = &ui_font_chinese_12,
 #endif
     .user_data = NULL,
 };

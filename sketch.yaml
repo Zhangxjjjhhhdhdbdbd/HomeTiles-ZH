@@ -12,7 +12,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
   waveshare_b4:
     fqbn: esp32:esp32:esp32p4:UploadSpeed=921600,USBMode=default,CDCOnBoot=default,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,FlashFreq=80,FlashMode=qio,FlashSize=32M,PartitionScheme=app13M_data7M_32MB,DebugLevel=none,PSRAM=enabled,EraseFlash=none,JTAGAdapter=default,ChipVariant=prev3
@@ -27,7 +28,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
   waveshare_b4_rev3:
     fqbn: esp32:esp32:esp32p4:UploadSpeed=921600,USBMode=default,CDCOnBoot=default,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,FlashFreq=80,FlashMode=qio,FlashSize=32M,PartitionScheme=app13M_data7M_32MB,DebugLevel=none,PSRAM=enabled,EraseFlash=none,JTAGAdapter=default,ChipVariant=postv3
@@ -42,7 +44,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
   waveshare_4_3:
     fqbn: esp32:esp32:esp32p4:UploadSpeed=921600,USBMode=default,CDCOnBoot=default,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,FlashFreq=80,FlashMode=qio,FlashSize=32M,PartitionScheme=app13M_data7M_32MB,DebugLevel=none,PSRAM=enabled,EraseFlash=none,JTAGAdapter=default,ChipVariant=prev3
@@ -57,7 +60,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
   waveshare_4_3_rev3:
     fqbn: esp32:esp32:esp32p4:UploadSpeed=921600,USBMode=default,CDCOnBoot=default,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,FlashFreq=80,FlashMode=qio,FlashSize=32M,PartitionScheme=app13M_data7M_32MB,DebugLevel=none,PSRAM=enabled,EraseFlash=none,JTAGAdapter=default,ChipVariant=postv3
@@ -72,7 +76,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
   waveshare_5:
     fqbn: esp32:esp32:esp32p4:UploadSpeed=921600,USBMode=default,CDCOnBoot=default,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,FlashFreq=80,FlashMode=qio,FlashSize=32M,PartitionScheme=app13M_data7M_32MB,DebugLevel=none,PSRAM=enabled,EraseFlash=none,JTAGAdapter=default,ChipVariant=prev3
@@ -87,7 +92,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
   waveshare_5_rev3:
     fqbn: esp32:esp32:esp32p4:UploadSpeed=921600,USBMode=default,CDCOnBoot=default,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,FlashFreq=80,FlashMode=qio,FlashSize=32M,PartitionScheme=app13M_data7M_32MB,DebugLevel=none,PSRAM=enabled,EraseFlash=none,JTAGAdapter=default,ChipVariant=postv3
@@ -102,7 +108,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
   waveshare_7:
     fqbn: esp32:esp32:esp32p4:UploadSpeed=921600,USBMode=default,CDCOnBoot=default,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,FlashFreq=80,FlashMode=qio,FlashSize=32M,PartitionScheme=app13M_data7M_32MB,DebugLevel=none,PSRAM=enabled,EraseFlash=none,JTAGAdapter=default,ChipVariant=prev3
@@ -117,7 +124,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
   waveshare_7_rev3:
     fqbn: esp32:esp32:esp32p4:UploadSpeed=921600,USBMode=default,CDCOnBoot=default,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,FlashFreq=80,FlashMode=qio,FlashSize=32M,PartitionScheme=app13M_data7M_32MB,DebugLevel=none,PSRAM=enabled,EraseFlash=none,JTAGAdapter=default,ChipVariant=postv3
@@ -132,7 +140,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
   waveshare_8:
     fqbn: esp32:esp32:esp32p4:UploadSpeed=921600,USBMode=default,CDCOnBoot=default,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,FlashFreq=80,FlashMode=qio,FlashSize=32M,PartitionScheme=app13M_data7M_32MB,DebugLevel=none,PSRAM=enabled,EraseFlash=none,JTAGAdapter=default,ChipVariant=prev3
@@ -147,7 +156,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
   waveshare_8_rev3:
     fqbn: esp32:esp32:esp32p4:UploadSpeed=921600,USBMode=default,CDCOnBoot=default,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,FlashFreq=80,FlashMode=qio,FlashSize=32M,PartitionScheme=app13M_data7M_32MB,DebugLevel=none,PSRAM=enabled,EraseFlash=none,JTAGAdapter=default,ChipVariant=postv3
@@ -162,7 +172,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
   waveshare_10_1:
     fqbn: esp32:esp32:esp32p4:UploadSpeed=921600,USBMode=default,CDCOnBoot=default,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,FlashFreq=80,FlashMode=qio,FlashSize=32M,PartitionScheme=app13M_data7M_32MB,DebugLevel=none,PSRAM=enabled,EraseFlash=none,JTAGAdapter=default,ChipVariant=prev3
@@ -177,7 +188,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
   waveshare_10_1_rev3:
     fqbn: esp32:esp32:esp32p4:UploadSpeed=921600,USBMode=default,CDCOnBoot=default,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,FlashFreq=80,FlashMode=qio,FlashSize=32M,PartitionScheme=app13M_data7M_32MB,DebugLevel=none,PSRAM=enabled,EraseFlash=none,JTAGAdapter=default,ChipVariant=postv3
@@ -192,7 +204,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
   layout_test_1024x600:
     fqbn: esp32:esp32:esp32p4:UploadSpeed=921600,USBMode=default,CDCOnBoot=default,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,FlashFreq=80,FlashMode=qio,FlashSize=32M,PartitionScheme=app13M_data7M_32MB,DebugLevel=none,PSRAM=enabled,EraseFlash=none,JTAGAdapter=default,ChipVariant=prev3
@@ -207,7 +220,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
   layout_test_480x480:
     fqbn: esp32:esp32:esp32p4:UploadSpeed=921600,USBMode=default,CDCOnBoot=default,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,FlashFreq=80,FlashMode=qio,FlashSize=32M,PartitionScheme=app13M_data7M_32MB,DebugLevel=none,PSRAM=enabled,EraseFlash=none,JTAGAdapter=default,ChipVariant=prev3
@@ -222,7 +236,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
   guition_jc8012p4a1:
     fqbn: esp32:esp32:esp32p4:UploadSpeed=921600,USBMode=default,CDCOnBoot=default,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,FlashFreq=80,FlashMode=qio,FlashSize=16M,PartitionScheme=custom,DebugLevel=none,PSRAM=enabled,EraseFlash=none,JTAGAdapter=default,ChipVariant=prev3
@@ -237,7 +252,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
   guition_jc4880p443_portrait:
     fqbn: esp32:esp32:esp32p4:UploadSpeed=921600,USBMode=hwcdc,CDCOnBoot=cdc,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,FlashFreq=80,FlashMode=qio,FlashSize=16M,PartitionScheme=custom,DebugLevel=none,PSRAM=enabled,EraseFlash=none,JTAGAdapter=default,ChipVariant=prev3
@@ -252,7 +268,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
   guition_jc4880p443_portrait_rev3:
     fqbn: esp32:esp32:esp32p4:UploadSpeed=921600,USBMode=hwcdc,CDCOnBoot=cdc,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,FlashFreq=80,FlashMode=qio,FlashSize=16M,PartitionScheme=custom,DebugLevel=none,PSRAM=enabled,EraseFlash=none,JTAGAdapter=default,ChipVariant=postv3
@@ -267,7 +284,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
   waveshare_7b:
     fqbn: esp32:esp32:esp32p4:UploadSpeed=921600,USBMode=default,CDCOnBoot=default,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,FlashFreq=80,FlashMode=qio,FlashSize=32M,PartitionScheme=app13M_data7M_32MB,DebugLevel=none,PSRAM=enabled,EraseFlash=none,JTAGAdapter=default,ChipVariant=prev3
@@ -282,7 +300,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
   waveshare_7b_rev3:
     fqbn: esp32:esp32:esp32p4:UploadSpeed=921600,USBMode=default,CDCOnBoot=default,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,FlashFreq=80,FlashMode=qio,FlashSize=32M,PartitionScheme=app13M_data7M_32MB,DebugLevel=none,PSRAM=enabled,EraseFlash=none,JTAGAdapter=default,ChipVariant=postv3
@@ -297,7 +316,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
   guition_jc8012p4a1_v2:
     fqbn: esp32:esp32:esp32p4:UploadSpeed=921600,USBMode=hwcdc,CDCOnBoot=cdc,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,FlashFreq=80,FlashMode=qio,FlashSize=16M,PartitionScheme=custom,DebugLevel=none,PSRAM=enabled,EraseFlash=none,JTAGAdapter=default,ChipVariant=prev3
@@ -312,7 +332,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
   guition_jc8012p4a1_v3:
     fqbn: esp32:esp32:esp32p4:UploadSpeed=921600,USBMode=hwcdc,CDCOnBoot=cdc,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,FlashFreq=80,FlashMode=qio,FlashSize=16M,PartitionScheme=custom,DebugLevel=none,PSRAM=enabled,EraseFlash=none,JTAGAdapter=default,ChipVariant=postv3
@@ -327,7 +348,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
   guition_jc1060p470c:
     fqbn: esp32:esp32:esp32p4:UploadSpeed=921600,USBMode=default,CDCOnBoot=default,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,FlashFreq=80,FlashMode=qio,FlashSize=16M,PartitionScheme=custom,DebugLevel=none,PSRAM=enabled,EraseFlash=none,JTAGAdapter=default,ChipVariant=prev3
@@ -342,7 +364,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
   guition_jc1060p470c_v2:
     fqbn: esp32:esp32:esp32p4:UploadSpeed=921600,USBMode=default,CDCOnBoot=default,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,FlashFreq=80,FlashMode=qio,FlashSize=16M,PartitionScheme=custom,DebugLevel=none,PSRAM=enabled,EraseFlash=none,JTAGAdapter=default,ChipVariant=prev3
@@ -357,7 +380,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
   guition_jc1060p470c_v3:
     fqbn: esp32:esp32:esp32p4:UploadSpeed=921600,USBMode=default,CDCOnBoot=default,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,FlashFreq=80,FlashMode=qio,FlashSize=16M,PartitionScheme=custom,DebugLevel=none,PSRAM=enabled,EraseFlash=none,JTAGAdapter=default,ChipVariant=postv3
@@ -372,7 +396,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
   guition_esp32_4848s040:
     fqbn: esp32:esp32:esp32s3:UploadSpeed=921600,USBMode=hwcdc,CDCOnBoot=default,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,CPUFreq=240,FlashMode=qio,FlashSize=16M,PartitionScheme=custom,DebugLevel=none,PSRAM=opi,LoopCore=1,EventsCore=1,EraseFlash=none,JTAGAdapter=default,ZigbeeMode=default
@@ -387,7 +412,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
   golden_security_gs_t3e_v2:
     fqbn: esp32:esp32:esp32s3:UploadSpeed=921600,USBMode=hwcdc,CDCOnBoot=default,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,CPUFreq=240,FlashMode=qio,FlashSize=16M,PartitionScheme=custom,DebugLevel=none,PSRAM=opi,LoopCore=1,EventsCore=1,EraseFlash=none,JTAGAdapter=default,ZigbeeMode=default
@@ -402,7 +428,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
   golden_security_gs_t3e_v24:
     fqbn: esp32:esp32:esp32s3:UploadSpeed=921600,USBMode=hwcdc,CDCOnBoot=default,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,CPUFreq=240,FlashMode=qio,FlashSize=16M,PartitionScheme=custom,DebugLevel=none,PSRAM=opi,LoopCore=1,EventsCore=1,EraseFlash=none,JTAGAdapter=default,ZigbeeMode=default
@@ -427,7 +454,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
   waveshare_s3_touch_lcd_4:
     fqbn: esp32:esp32:esp32s3:UploadSpeed=921600,USBMode=hwcdc,CDCOnBoot=cdc,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,CPUFreq=240,FlashMode=qio,FlashSize=16M,PartitionScheme=custom,DebugLevel=none,PSRAM=opi,LoopCore=1,EventsCore=1,EraseFlash=none,JTAGAdapter=default,ZigbeeMode=default
@@ -442,7 +470,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
   waveshare_s3_touch_lcd_7:
     fqbn: esp32:esp32:esp32s3:UploadSpeed=921600,USBMode=hwcdc,CDCOnBoot=cdc,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,CPUFreq=240,FlashMode=qio,FlashSize=16M,PartitionScheme=custom,DebugLevel=none,PSRAM=opi,LoopCore=1,EventsCore=1,EraseFlash=none,JTAGAdapter=default,ZigbeeMode=default
@@ -457,7 +486,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
   
   waveshare_s3_touch_lcd_7b:
     fqbn: esp32:esp32:esp32s3:UploadSpeed=921600,USBMode=hwcdc,CDCOnBoot=cdc,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,CPUFreq=240,FlashMode=qio,FlashSize=16M,PartitionScheme=custom,DebugLevel=none,PSRAM=opi,LoopCore=1,EventsCore=1,EraseFlash=none,JTAGAdapter=default,ZigbeeMode=default
@@ -472,7 +502,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
   waveshare_s3_touch_lcd_4b:
     fqbn: esp32:esp32:esp32s3:UploadSpeed=921600,USBMode=hwcdc,CDCOnBoot=cdc,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,CPUFreq=240,FlashMode=qio,FlashSize=16M,PartitionScheme=custom,DebugLevel=none,PSRAM=opi,LoopCore=1,EventsCore=1,EraseFlash=none,JTAGAdapter=default,ZigbeeMode=default
@@ -487,7 +518,8 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
   guition_jc1060f570c:
     fqbn: esp32:esp32:esp32s31:UploadSpeed=921600,USBMode=hwcdc,CDCOnBoot=cdc,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,PartitionScheme=custom,DebugLevel=none,EraseFlash=none,JTAGAdapter=default,ZigbeeMode=default
@@ -502,6 +534,7 @@ profiles:
       - M5GFX (0.2.27)
       - M5Unified (0.2.20)
       - OneWire (2.3.8)
-      - PubSubClient (2.8)
+      - ArduinoWebsockets (0.5.4)
+      - esp32_opus (1.0.3)
 
 default_profile: waveshare_8

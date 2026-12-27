@@ -845,6 +845,48 @@ static uint32_t hs_to_rgb(float h, float s) {
   return clamp_rgb(r, g, b);
 }
 
+// Decode \uXXXX escapes (Home Assistant sends ensure_ascii JSON) into UTF-8.
+// The hand-written extractors below copy raw spans, so without this the panel
+// shows the escape text itself (e.g. fan modes "\u81ea\u52a8").
+static void decodeUnicodeEscapes(String& s) {
+  if (s.indexOf("\\u") < 0 && s.indexOf("\\U") < 0) return;
+  String out;
+  out.reserve(s.length());
+  const int n = s.length();
+  int i = 0;
+  while (i < n) {
+    if (s[i] == '\\' && i + 5 < n && (s[i + 1] == 'u' || s[i + 1] == 'U')) {
+      unsigned code = 0;
+      bool ok = true;
+      for (int k = 2; k <= 5; ++k) {
+        const char c = s[i + k];
+        code <<= 4;
+        if (c >= '0' && c <= '9') code |= (unsigned)(c - '0');
+        else if (c >= 'a' && c <= 'f') code |= (unsigned)(c - 'a' + 10);
+        else if (c >= 'A' && c <= 'F') code |= (unsigned)(c - 'A' + 10);
+        else { ok = false; break; }
+      }
+      if (ok) {
+        if (code < 0x80) {
+          out += (char)code;
+        } else if (code < 0x800) {
+          out += (char)(0xC0 | (code >> 6));
+          out += (char)(0x80 | (code & 0x3F));
+        } else {
+          out += (char)(0xE0 | (code >> 12));
+          out += (char)(0x80 | ((code >> 6) & 0x3F));
+          out += (char)(0x80 | (code & 0x3F));
+        }
+        i += 6;
+        continue;
+      }
+    }
+    out += s[i];
+    ++i;
+  }
+  s = out;
+}
+
 // Lenient variants kept on purpose: unlike hometiles_json::stringSpan these
 // accept the first quoted run after the colon and treat an empty result as a
 // miss. Several callers rely on that for payloads that mix quoted and bare
@@ -861,6 +903,7 @@ static bool extract_json_string_field(const String& src, const char* key, String
   if (q2 < 0) return false;
   out = src.substring(q1 + 1, q2);
   out.trim();
+  decodeUnicodeEscapes(out);
   return out.length() > 0;
 }
 
@@ -885,6 +928,7 @@ static bool extract_json_string_field_cstr(const char* src, const char* key, Str
     out += *p;
   }
   out.trim();
+  decodeUnicodeEscapes(out);
   return out.length() > 0;
 }
 
@@ -896,6 +940,7 @@ static bool extract_json_array_field(const String& src, const char* key, String&
   if (start < 0 || end < start) return false;
   out = src.substring(start + 1, end);
   out.trim();
+  decodeUnicodeEscapes(out);
   return out.length() > 0;
 }
 

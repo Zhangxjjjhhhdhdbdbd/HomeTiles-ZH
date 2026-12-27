@@ -75,7 +75,7 @@ void setVolume(float volume);
 // Steps 0..10 are 0..30 dB in 3 dB steps, then 33, 34.5, 36 and 37.5 dB
 // (the es7210_mic_gain_t steps). Loop task only.
 constexpr uint8_t kMaxMicGainStep = 14;
-constexpr uint8_t kDefaultMicGainStep = 10;  // 30 dB, the former fixed gain
+constexpr uint8_t kDefaultMicGainStep = 14;  // 42 dB: wake at conversational distance
 // Gain of a step in tenths of a dB (0..375); steps above the maximum clamp.
 inline uint16_t micGainTenthsDb(uint8_t step) {
   if (step > kMaxMicGainStep) step = kMaxMicGainStep;

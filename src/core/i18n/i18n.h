@@ -1121,6 +1121,12 @@ struct Strings {
   const char* settings_night_end;
   const char* settings_night_touch;
   const char* settings_night_after;
+  // XiaoZhi AI settings category (label, status, wake word, pairing).
+  const char* xiaozhi_label;
+  const char* xiaozhi_on;
+  const char* xiaozhi_off;
+  const char* xiaozhi_wake_word;
+  const char* xiaozhi_pair;
 };
 
 // Locale-specific display rules and short runtime strings shared by

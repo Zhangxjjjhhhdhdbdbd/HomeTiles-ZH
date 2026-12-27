@@ -143,7 +143,7 @@ constexpr const char* kPrefsMutedKey = "muted";
 // Comma-separated chosen wake word ids (names, not catalog bits).
 constexpr const char* kPrefsWakeWordsKey = "wake_words";
 constexpr const char* kPrefsMicKey = "mic_on";
-constexpr const char* kPrefsMicGainKey = "mic_gain";
+constexpr const char* kPrefsMicGainKey = "mic_gain_v2";  // v2: 42 dB default, ignores the stored 30 dB
 constexpr const char* kPrefsVolumeLimitKey = "vol_limit";
 // Volume sliders send many steps; store once they settle and nothing plays
 // (flash writes stall both cores and would click in the output).
