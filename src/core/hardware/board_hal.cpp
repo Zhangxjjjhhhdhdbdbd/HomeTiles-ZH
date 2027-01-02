@@ -1,11 +1,12 @@
 #include "src/core/hardware/board_hal.h"
 
+#include "src/core/firmware/usb_restart.h"
 #include "src/devices/device.h"
 #include "src/devices/device_select.h"
 #include "src/video/local_camera/local_camera.h"
 #include "src/audio/speaker.h"
 
-#if defined(DEVICE_WAVESHARE_4B)
+#if defined(DEVICE_WAVESHARE_4B) || defined(DEVICE_AVATTO_HA_XS01)
 #include <esp_private/system_internal.h>
 #endif
 #if defined(DEVICE_ESP32_S3_RGB_480)
@@ -13,6 +14,8 @@
 #endif
 
 bool BoardHAL::init() {
+  // After an update that ended in a crash.
+  usb_restart::allow();
   return Device::init();
 }
 
@@ -94,8 +97,9 @@ void BoardHAL::prepareForRestart() {
 }
 
 void BoardHAL::restart() {
+  usb_restart::allow();
   Serial.flush();
-#if defined(DEVICE_WAVESHARE_4B)
+#if defined(DEVICE_WAVESHARE_4B) || defined(DEVICE_AVATTO_HA_XS01)
   Serial.println("[BoardHAL] Restart via no-OS restart");
   Serial.flush();
   esp_restart_noos();

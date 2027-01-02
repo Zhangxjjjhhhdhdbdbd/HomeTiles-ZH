@@ -18,6 +18,7 @@
 
 #include "src/core/firmware/firmware_metadata.h"
 #include "src/core/firmware/firmware_version.h"
+#include "src/core/firmware/usb_restart.h"
 #include "src/core/firmware/version_order.h"
 #include "src/devices/device.h"
 #include "src/devices/guition_esp32_4848s040/s3_diagnostics.h"
@@ -327,6 +328,13 @@ bool releaseAssetDeviceKey(String& key_out, String& error_out) {
   if (strcmp(silicon.variant, "post_v3") == 0) {
     key_out = "elecrow_crowpanel_10_1_rev3";
   } else if (strcmp(silicon.variant, "pre_v3") != 0) {
+    error_out = String("unknown firmware silicon variant ") + silicon.variant;
+    return false;
+  }
+#elif defined(DEVICE_AVATTO_HA_XS01)
+  if (strcmp(silicon.variant, "post_v3") == 0) {
+    key_out = "avatto_ha_xs01";
+  } else {
     error_out = String("unknown firmware silicon variant ") + silicon.variant;
     return false;
   }
@@ -865,6 +873,7 @@ bool install(const char* tag, ProgressFn progress, String& error_out) {
   }
   // Clean up any unfinished Web OTA session.
   if (Update.isRunning()) Update.abort();
+  const usb_restart::Forbidden no_usb_restart;
 
   String asset_device_key;
   if (!releaseAssetDeviceKey(asset_device_key, error_out)) {
