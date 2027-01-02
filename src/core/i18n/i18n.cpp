@@ -111,10 +111,8 @@ static const Strings kStringsDe = {
     "Auto (Lokalisierung)",
     "24 Stunden",
     "12 Stunden",
-
     "Home",
     "Ordner ",
-
     "Waveshare Admin-Panel",
     "Klicke auf eine Kachel, um sie zu bearbeiten. Kacheln lassen sich per Drag & Drop verschieben und am Eckgriff vergrößern oder verkleinern. Wähle den Typ und passe die Einstellungen an.",
     "Ordner / Tab löschen",
@@ -139,7 +137,6 @@ static const Strings kStringsDe = {
     "Hier nur die update.bin hochladen. Die factory.bin ist nur für den ersten Flash gedacht.",
     "Datei auswählen",
     "Keine Datei ausgewählt",
-
     "Verbunden",
     "Getrennt",
     "WLAN",
@@ -152,7 +149,6 @@ static const Strings kStringsDe = {
     "MQTT nicht konfiguriert",
     "Ja",
     "Nein",
-
     "MQTT Host / IP",
     "Port",
     "Benutzername",
@@ -170,11 +166,8 @@ static const Strings kStringsDe = {
     "Bridge-Konfiguration gespeichert",
     "Die Daten wurden per MQTT übertragen.",
     "Speichern fehlgeschlagen",
-
-
     "Display",
     "Nie",
-
     "Leer",
     "Sensor",
     "Energie",
@@ -187,7 +180,6 @@ static const Strings kStringsDe = {
     "Text",
     "Settings",
     "Zurück",
-
     "Keine Auswahl",
     "Sensor Entity",
     "Einheit",
@@ -242,7 +234,6 @@ static const Strings kStringsDe = {
     "Max 31 Zeichen gespeichert.",
     "Ziel-Ordner",
     "Szene / Skript / Button",
-
     "Bitte zuerst eine Kachel wählen",
     "Kachel kopiert",
     "Keine kopierte Kachel vorhanden",
@@ -253,7 +244,7 @@ static const Strings kStringsDe = {
     "Nur auf eine leere Kachel einfügen",
     "Hier ist kein Platz für diese Kachel",
     "Dieser Ordner kann nicht gelöscht werden",
-    "Ordner \"{name}\" wirklich löschen?\n\nAlle Kacheln in diesem Ordner werden gelöscht und die Ordner-Kachel im übergeordneten Ordner wird entfernt.",
+    "Ordner \\\"{name}\\\" wirklich löschen?\\n\\nAlle Kacheln in diesem Ordner werden gelöscht und die Ordner-Kachel im übergeordneten Ordner wird entfernt.",
     "Ordner gelöscht",
     "Fehler beim Löschen",
     "Ordner nicht gefunden",
@@ -268,8 +259,8 @@ static const Strings kStringsDe = {
     "Import läuft...",
     "Import abgeschlossen!",
     "Import läuft: {done} von {total}",
-    "Import nicht möglich: \"{tile}\" hat in \"{folder}\" keinen Platz. Es wurde nichts geändert.",
-    "Import bei \"{tile}\" in \"{folder}\" abgebrochen. Bitte erneut importieren.",
+    "Import nicht möglich: \\\"{tile}\\\" hat in \\\"{folder}\\\" keinen Platz. Es wurde nichts geändert.",
+    "Import bei \\\"{tile}\\\" in \\\"{folder}\\\" abgebrochen. Bitte erneut importieren.",
     "Bildschirmschoner",
     "Kachel passt dort nicht hin",
     "Keine sinnvolle Anordnung gefunden",
@@ -287,13 +278,7 @@ static const Strings kStringsDe = {
     "Warte auf Neustart...",
     "Update erfolgreich installiert. Das Gerät startet jetzt neu.",
     "Firmware-Update fehlgeschlagen",
-
-    // On-device Wi-Fi selection (Settings popup, see tab_settings.cpp).
     "Zurück",
-
-
-
-
     "Nach Updates suchen",
     "Suche nach Updates...",
     "Firmware ist aktuell",
@@ -303,9 +288,7 @@ static const Strings kStringsDe = {
     "Update wird geladen...",
     "Update fehlgeschlagen",
     "Installiert! Neustart...",
-
     "Trennen",
-
     "Bilder verwenden",
     "Zufällige Reihenfolge",
     "Bilder",
@@ -402,29 +385,22 @@ static const Strings kStringsDe = {
     "Screensaver gespeichert!",
     "Screensaver konnte nicht gespeichert werden",
     "Screensaver konnte nicht geladen werden",
-
-
     "IP-Konfiguration",
     "DHCP ist ausgewählt. Die Adresse wird nach Speichern und Neustart automatisch bezogen.",
     "Erforderlich: Statische IP, Gateway und Subnetzmaske. DNS ist optional. Fehlt eine Angabe oder ist sie ungültig, wird DHCP verwendet. Gilt nach Speichern und Neustart.",
-
     "Admin-Panel",
     "Diashow",
-
     "Verbindungsart",
     "Die Verbindungsart wird nach dem Neustart verwendet.",
     "Statische IP verwenden",
-
     "Anzeigen",
     "Verbergen",
-
     "Crash-Log herunterladen",
     "SD-Diagnose öffnen",
     "Gespeicherter Core-Dump",
     "Core-Dump herunterladen",
     "Core-Dump löschen",
     "Der Core-Dump lässt sich am PC mit esp-coredump und dem Build-ELF zu einem vollständigen Stacktrace auflösen.",
-
     "Dateimanager",
     "Prüfe...",
     "Aktualisieren",
@@ -438,20 +414,16 @@ static const Strings kStringsDe = {
     "Geändert",
     "Größe",
     "Noch nicht geladen.",
-
     "Neustart...",
-
     "An",
     "Aus",
     "Lade...",
-
     "Wiedergabe",
     "Pausiert",
     "Leerlauf",
     "Standby",
     "Aus",
     "Keine Wiedergabe",
-
     "Kamera / Bild",
     "Bereit",
     "Bridge wird angefragt ...",
@@ -514,7 +486,6 @@ static const Strings kStringsDe = {
     "Kamera-Topic fehlt",
     "MQTT-Warteschlange voll",
     "Vollbild",
-
     "I/O",
     "Temperatur",
     "Name",
@@ -528,7 +499,7 @@ static const Strings kStringsDe = {
     "Nach Neustart",
     "Nachkommastellen",
     "Zuordnung entfernen",
-    "\"{name}\" entfernen?",
+    "\\\"{name}\\\" entfernen?",
     "Keine lokale I/O-Zuordnung.",
     "Dieses Gerät hat noch kein geprüftes konfigurierbares GPIO-Profil.",
     "Ungespeicherte Änderungen",
@@ -552,7 +523,6 @@ static const Strings kStringsDe = {
     "LED-Streifen",
     "Netzteil",
     "LEDs",
-
     "PIN-Schutz",
     "Kachel ausblenden",
     "PIN",
@@ -574,7 +544,7 @@ static const Strings kStringsDe = {
     "Mache zuerst ein Feld in Home frei, damit die Einstellungen-Kachel wieder eingefügt werden kann.",
     "Die PIN muss aus 4 bis 8 Ziffern bestehen.",
     "Ordner mit PIN schützen",
-        "PIN",
+    "PIN",
     "4 bis 8 Ziffern",
     "PIN übernehmen",
     "Ordner-PIN gespeichert",
@@ -818,7 +788,7 @@ static const Strings kStringsDe = {
     "Licht",
     "Klima",
     "Szenen",
-    "Hallo!\nZum Blättern wischen",
+    "Hallo!\\nZum Blättern wischen",
     "Quer",
     "Hochkant",
     "Dieser Ordner ist mit einer PIN gesperrt. Seiten haben keine PIN. Sperre entfernen und als Seite zeigen?",
@@ -827,7 +797,6 @@ static const Strings kStringsDe = {
     "Seiten haben keine PIN.",
     "Seiten",
     "Der Ordner enthält noch Kacheln. Löschen geht über „Löschen“.",
-
     "Ausrichtung",
     "Waagerecht",
     "Senkrecht",
@@ -995,10 +964,8 @@ static const Strings kStringsEn = {
     "Auto (localization)",
     "24-hour",
     "12-hour",
-
     "Home",
     "Folder ",
-
     "Waveshare Admin Panel",
     "Click a tile to edit it. Drag and drop tiles to move them, or use the corner handle to resize them. Choose the type and adjust its settings.",
     "Delete Folder / Tab",
@@ -1023,7 +990,6 @@ static const Strings kStringsEn = {
     "Upload only the update.bin here. The factory.bin is only for the first flash.",
     "Choose file",
     "No file selected",
-
     "Connected",
     "Disconnected",
     "WiFi",
@@ -1036,7 +1002,6 @@ static const Strings kStringsEn = {
     "MQTT not configured",
     "Yes",
     "No",
-
     "MQTT Host / IP",
     "Port",
     "Username",
@@ -1054,11 +1019,8 @@ static const Strings kStringsEn = {
     "Bridge configuration saved",
     "Data was sent via MQTT.",
     "Save failed",
-
-
     "Display",
     "Never",
-
     "Empty",
     "Sensor",
     "Energy",
@@ -1071,7 +1033,6 @@ static const Strings kStringsEn = {
     "Text",
     "Settings",
     "Back",
-
     "No selection",
     "Sensor Entity",
     "Unit",
@@ -1126,7 +1087,6 @@ static const Strings kStringsEn = {
     "Max 31 characters are stored.",
     "Target folder",
     "Scene / Script / Button",
-
     "Please select a tile first",
     "Tile copied",
     "No copied tile available",
@@ -1137,7 +1097,7 @@ static const Strings kStringsEn = {
     "Paste only onto an empty tile",
     "Not enough space for this tile here",
     "This folder cannot be deleted",
-    "Delete folder \"{name}\"?\n\nAll tiles in this folder will be deleted and the folder tile in the parent folder will be removed.",
+    "Delete folder \\\"{name}\\\"?\\n\\nAll tiles in this folder will be deleted and the folder tile in the parent folder will be removed.",
     "Folder deleted",
     "Delete failed",
     "Folder not found",
@@ -1152,8 +1112,8 @@ static const Strings kStringsEn = {
     "Import in progress...",
     "Import complete!",
     "Importing: {done} of {total}",
-    "Import not possible: \"{tile}\" does not fit in \"{folder}\". Nothing was changed.",
-    "Import stopped at \"{tile}\" in \"{folder}\". Please import again.",
+    "Import not possible: \\\"{tile}\\\" does not fit in \\\"{folder}\\\". Nothing was changed.",
+    "Import stopped at \\\"{tile}\\\" in \\\"{folder}\\\". Please import again.",
     "Screensaver",
     "Tile does not fit there",
     "No valid arrangement found",
@@ -1171,13 +1131,7 @@ static const Strings kStringsEn = {
     "Waiting for restart...",
     "Update installed successfully. The device is restarting now.",
     "Firmware update failed",
-
-    // On-device WiFi selection (Settings popup, see tab_settings.cpp)
     "Back",
-
-
-
-
     "Check for updates",
     "Checking for updates...",
     "Firmware is up to date",
@@ -1187,9 +1141,7 @@ static const Strings kStringsEn = {
     "Downloading update...",
     "Update failed",
     "Installed! Restarting...",
-
     "Disconnect",
-
     "Use images",
     "Shuffle",
     "Images",
@@ -1286,29 +1238,22 @@ static const Strings kStringsEn = {
     "Screensaver saved!",
     "Could not save screensaver",
     "Could not load screensaver",
-
-
     "IP configuration",
     "DHCP is selected. The address is assigned automatically after Save and Restart.",
     "Required: Static IP, gateway and subnet mask. DNS is optional. If a value is missing or invalid, DHCP is used. Applies after Save and Restart.",
-
     "Admin Panel",
     "Slideshow",
-
     "Connection type",
     "The connection type is used after restart.",
     "Use static IP address",
-
     "Show",
     "Hide",
-
     "Download crash log",
     "Open SD diagnostics",
     "Stored core dump",
     "Download core dump",
     "Delete core dump",
     "Decode the core dump on a PC with esp-coredump and the build ELF to get a full stack trace.",
-
     "File Manager",
     "Checking...",
     "Refresh",
@@ -1322,20 +1267,16 @@ static const Strings kStringsEn = {
     "Modified",
     "Size",
     "Not loaded yet.",
-
     "Restarting...",
-
     "On",
     "Off",
     "Loading...",
-
     "Playing",
     "Paused",
     "Idle",
     "Standby",
     "Off",
     "Nothing playing",
-
     "Camera / Picture",
     "Ready",
     "Requesting bridge ...",
@@ -1398,7 +1339,6 @@ static const Strings kStringsEn = {
     "Camera topic missing",
     "MQTT queue full",
     "Full screen",
-
     "I/O",
     "Temperature",
     "Name",
@@ -1412,7 +1352,7 @@ static const Strings kStringsEn = {
     "After restart",
     "Decimals",
     "Remove assignment",
-    "Remove \"{name}\"?",
+    "Remove \\\"{name}\\\"?",
     "No local I/O assigned.",
     "This device has no verified configurable GPIO profile yet.",
     "Unsaved changes",
@@ -1436,7 +1376,6 @@ static const Strings kStringsEn = {
     "LED strip",
     "Power supply",
     "LEDs",
-
     "PIN protection",
     "Hide tile",
     "PIN",
@@ -1458,7 +1397,7 @@ static const Strings kStringsEn = {
     "Free one cell in Home first so the Settings tile can be restored.",
     "The PIN must contain 4 to 8 digits.",
     "Protect this folder with a PIN",
-        "PIN",
+    "PIN",
     "4 to 8 digits",
     "Apply PIN",
     "Folder PIN saved",
@@ -1702,7 +1641,7 @@ static const Strings kStringsEn = {
     "Lights",
     "Climate",
     "Scenes",
-    "Welcome!\nSwipe to change pages",
+    "Welcome!\\nSwipe to change pages",
     "Landscape",
     "Portrait",
     "This folder is locked with a PIN. Pages have no PIN. Remove the lock and show it as a page?",
@@ -1711,7 +1650,6 @@ static const Strings kStringsEn = {
     "Pages have no PIN.",
     "Pages",
     "The folder still contains tiles. Remove it with “Delete”.",
-
     "Orientation",
     "Horizontal",
     "Vertical",
@@ -1768,11 +1706,11 @@ static const Strings kStringsEn = {
     "End",
     "On touch",
     "Dark after",
-"XiaoZhi AI",
-"Enabled",
-"Disabled",
-"Wake word",
-"Pairing",
+    "XiaoZhi AI",
+    "Enabled",
+    "Disabled",
+    "Wake word",
+    "Pairing",
 };
 
 static const Strings kStringsFr = {
@@ -1871,18 +1809,16 @@ static const Strings kStringsFr = {
     "il y a %d j",
     "fr",
     "fr",
-    "Langue\u00A0:",
-    "Fuseau horaire\u00A0:",
-    "Format de l'heure\u00A0:",
-    "Format de date\u00A0:",
+    "Langue\\u00A0:",
+    "Fuseau horaire\\u00A0:",
+    "Format de l'heure\\u00A0:",
+    "Format de date\\u00A0:",
     "Auto (langue)",
     "Auto (localisation)",
     "24 heures",
     "12 heures",
-
     "Accueil",
     "Dossier ",
-
     "Panneau d'admin Waveshare",
     "Clique sur une tuile pour la modifier. Les tuiles se déplacent par glisser-déposer et se redimensionnent par la poignée d'angle. Choisis le type et ajuste ses réglages.",
     "Supprimer le dossier / l'onglet",
@@ -1907,7 +1843,6 @@ static const Strings kStringsFr = {
     "Téléverser uniquement le fichier update.bin ici. Le fichier factory.bin ne sert qu'au premier flash.",
     "Choisir un fichier",
     "Aucun fichier sélectionné",
-
     "Connecté",
     "Déconnecté",
     "WiFi",
@@ -1920,7 +1855,6 @@ static const Strings kStringsFr = {
     "MQTT non configuré",
     "Oui",
     "Non",
-
     "Hôte MQTT / IP",
     "Port",
     "Nom d'utilisateur",
@@ -1931,18 +1865,15 @@ static const Strings kStringsFr = {
     "Topic de base de l'appareil",
     "Préfixe Home Assistant",
     "Enregistrer",
-    "Vraiment redémarrer l'appareil\u00A0?",
+    "Vraiment redémarrer l'appareil\\u00A0?",
     "Redémarrer",
     "Configuration MQTT enregistrée",
     "L'appareil se reconnecte ...",
     "Configuration du bridge enregistrée",
     "Les données ont été transmises via MQTT.",
     "Échec de l'enregistrement",
-
-
     "Écran",
     "Jamais",
-
     "Vide",
     "Capteur",
     "Énergie",
@@ -1955,7 +1886,6 @@ static const Strings kStringsFr = {
     "Texte",
     "Réglages",
     "Retour",
-
     "Aucune sélection",
     "Entité capteur",
     "Unité",
@@ -2010,7 +1940,6 @@ static const Strings kStringsFr = {
     "31 caractères max enregistrés.",
     "Dossier cible",
     "Scène / Script / Bouton",
-
     "Choisis d'abord une tuile",
     "Tuile copiée",
     "Aucune tuile copiée",
@@ -2021,33 +1950,33 @@ static const Strings kStringsFr = {
     "Coller uniquement sur une tuile vide",
     "Pas assez de place pour cette tuile ici",
     "Ce dossier ne peut pas être supprimé",
-    "Vraiment supprimer le dossier \"{name}\"\u00A0?\n\nToutes les tuiles de ce dossier seront supprimées et la tuile du dossier sera retirée du dossier parent.",
+    "Vraiment supprimer le dossier \\\"{name}\\\"\\u00A0?\\n\\nToutes les tuiles de ce dossier seront supprimées et la tuile du dossier sera retirée du dossier parent.",
     "Dossier supprimé",
     "Erreur lors de la suppression",
     "Dossier introuvable",
-    "Tuile enregistrée & écran actualisé\u00A0!",
+    "Tuile enregistrée & écran actualisé\\u00A0!",
     "Inconnu",
     "Erreur réseau",
     "Erreur réseau lors de l'enregistrement",
-    "Export créé\u00A0!",
+    "Export créé\\u00A0!",
     "Échec de l'export",
     "JSON d'import invalide",
     "Échec de l'import",
     "Import en cours...",
-    "Import terminé\u00A0!",
-    "Importation\u00A0: {done} sur {total}",
-    "Import impossible\u00A0: « {tile} » n'a pas de place dans « {folder} ». Rien n'a été modifié.",
+    "Import terminé\\u00A0!",
+    "Importation\\u00A0: {done} sur {total}",
+    "Import impossible\\u00A0: « {tile} » n'a pas de place dans « {folder} ». Rien n'a été modifié.",
     "Import interrompu à « {tile} » dans « {folder} ». Veuillez relancer l'import.",
     "Écran de veille",
     "La tuile ne rentre pas à cet endroit",
     "Aucune disposition valable trouvée",
-    "Tuiles déplacées & enregistrées\u00A0!",
+    "Tuiles déplacées & enregistrées\\u00A0!",
     "Erreur lors du déplacement",
     "Déplacer vers le haut",
     "Déplacer vers le bas",
     "Erreur réseau lors du déplacement",
     "Création de la capture d'écran...",
-    "Capture enregistrée & téléchargement lancé\u00A0!",
+    "Capture enregistrée & téléchargement lancé\\u00A0!",
     "Échec de la capture d'écran",
     "Choisis d'abord un fichier update.bin",
     "Mise à jour du firmware...",
@@ -2055,13 +1984,7 @@ static const Strings kStringsFr = {
     "En attente du redémarrage...",
     "Mise à jour installée. L'appareil redémarre maintenant.",
     "Échec de la mise à jour du firmware",
-
-    // On-device Wi-Fi selection (Settings popup, see tab_settings.cpp).
     "Retour",
-
-
-
-
     "Mises à jour",
     "Recherche de mises à jour...",
     "Le firmware est à jour",
@@ -2070,10 +1993,8 @@ static const Strings kStringsFr = {
     "Échec de la recherche",
     "Téléchargement de la mise à jour...",
     "Échec de la mise à jour",
-    "Installé\u00A0! Redémarrage...",
-
+    "Installé\\u00A0! Redémarrage...",
     "Déconnecter",
-
     "Utiliser des images",
     "Ordre aléatoire",
     "Images",
@@ -2110,14 +2031,14 @@ static const Strings kStringsFr = {
     "Annuler",
     "Enregistrée",
     "Basculer",
-    "Redémarrer le panneau avec «\u00A0{layout}\u00A0»\u00A0?",
+    "Redémarrer le panneau avec «\\u00A0{layout}\\u00A0»\\u00A0?",
     "**{n} dossiers** sans place",
     "**1 dossier** sans place",
     "**{n} tuiles** sans place",
     "**1 tuile** sans place",
     "**Réglages** sans place",
     "Tout tient",
-    "Les modifications de «\u00A0{layout}\u00A0» ne sont pas enregistrées. Les abandonner\u00A0?",
+    "Les modifications de «\\u00A0{layout}\\u00A0» ne sont pas enregistrées. Les abandonner\\u00A0?",
     "Réserve",
     "enregistrée aussi",
     "**{n} tuiles** en réserve",
@@ -2127,7 +2048,7 @@ static const Strings kStringsFr = {
     "Icônes",
     "Fichier d’icônes",
     "Supprimer la tuile",
-    "Supprimer «\u00A0{tile}\u00A0»\u00A0? Elle disparaît de toutes les dispositions.",
+    "Supprimer «\\u00A0{tile}\\u00A0»\\u00A0? Elle disparaît de toutes les dispositions.",
     "Globale",
     "Personnalisée",
     "De la pochette",
@@ -2167,32 +2088,25 @@ static const Strings kStringsFr = {
     "Images JPEG dans le dossier /images de la carte microSD.",
     "Aucune carte microSD insérée.",
     "Aucun fichier JPEG dans /images - l'arrière-plan noir reste actif.",
-    "Écran de veille enregistré\u00A0!",
+    "Écran de veille enregistré\\u00A0!",
     "L'écran de veille n'a pas pu être enregistré",
     "L'écran de veille n'a pas pu être chargé",
-
-
     "Configuration IP",
     "DHCP est sélectionné. L'adresse sera attribuée automatiquement après enregistrement et redémarrage.",
-    "Requis\u00A0: IP statique, passerelle et masque de sous-réseau. Le DNS est facultatif. Si une valeur manque ou est invalide, DHCP est utilisé. Appliqué après enregistrement et redémarrage.",
-
+    "Requis\\u00A0: IP statique, passerelle et masque de sous-réseau. Le DNS est facultatif. Si une valeur manque ou est invalide, DHCP est utilisé. Appliqué après enregistrement et redémarrage.",
     "Panneau d'admin",
     "Diaporama",
-
     "Type de connexion",
     "Le type de connexion est utilisé après le redémarrage.",
     "Utiliser une IP statique",
-
     "Afficher",
     "Masquer",
-
     "Télécharger le journal de crash",
     "Ouvrir le diagnostic SD",
     "Core dump enregistré",
     "Télécharger le core dump",
     "Supprimer le core dump",
     "Le core dump peut être résolu sur PC avec esp-coredump et l'ELF du build pour obtenir une stack trace complète.",
-
     "Gestionnaire de fichiers",
     "Vérification...",
     "Actualiser",
@@ -2206,20 +2120,16 @@ static const Strings kStringsFr = {
     "Modifié",
     "Taille",
     "Pas encore chargé.",
-
     "Redémarrage...",
-
     "Allumé",
     "Éteint",
     "Chargement...",
-
     "Lecture",
     "En pause",
     "Inactif",
     "Veille",
     "Éteint",
     "Aucune lecture",
-
     "Caméra / Image",
     "Prêt",
     "Interrogation du bridge ...",
@@ -2282,7 +2192,6 @@ static const Strings kStringsFr = {
     "Topic caméra manquant",
     "File d'attente MQTT pleine",
     "Plein écran",
-
     "I/O",
     "Température",
     "Nom",
@@ -2296,7 +2205,7 @@ static const Strings kStringsFr = {
     "Après redémarrage",
     "Décimales",
     "Supprimer l’affectation",
-    "Supprimer « {name} »\u00A0?",
+    "Supprimer « {name} »\\u00A0?",
     "Aucune E/S locale n’est affectée.",
     "Cet appareil n’a pas encore de profil GPIO configurable vérifié.",
     "Modifications non enregistrées",
@@ -2306,7 +2215,7 @@ static const Strings kStringsFr = {
     "Enregistré",
     "Échec du chargement",
     "Impossible de charger les affectations d’E/S.",
-    "Les modifications d’E/S non enregistrées seront perdues. Redémarrer l’appareil\u00A0?",
+    "Les modifications d’E/S non enregistrées seront perdues. Redémarrer l’appareil\\u00A0?",
     "Redémarrage…",
     "Bouton",
     "Encodeur",
@@ -2320,7 +2229,6 @@ static const Strings kStringsFr = {
     "Ruban LED",
     "Alimentation",
     "LED",
-
     "Protection PIN",
     "Masquer la tuile",
     "Code PIN",
@@ -2342,7 +2250,7 @@ static const Strings kStringsFr = {
     "Libérez d’abord une case dans Accueil afin de restaurer la tuile Réglages.",
     "Le code PIN doit contenir entre 4 et 8 chiffres.",
     "Protéger ce dossier par un code PIN",
-        "Code PIN",
+    "Code PIN",
     "4 à 8 chiffres",
     "Appliquer le code PIN",
     "Code PIN du dossier enregistré",
@@ -2354,7 +2262,7 @@ static const Strings kStringsFr = {
     "Déposez Réglages ici pour masquer la tuile.",
     "Caméra intégrée",
     "Autoriser Home Assistant à utiliser la caméra intégrée",
-    "Désactivée par défaut. Une fois activée, l’écran capture des images fixes ou un flux en direct, uniquement tant que le Bridge Home Assistant les demande. Désactivée, le capteur reste en veille logicielle\u00A0; cette carte n’a aucun interrupteur matériel qui coupe l’alimentation de la caméra.",
+    "Désactivée par défaut. Une fois activée, l’écran capture des images fixes ou un flux en direct, uniquement tant que le Bridge Home Assistant les demande. Désactivée, le capteur reste en veille logicielle\\u00A0; cette carte n’a aucun interrupteur matériel qui coupe l’alimentation de la caméra.",
     "État",
     "Désactivée",
     "Vérification du capteur...",
@@ -2397,8 +2305,8 @@ static const Strings kStringsFr = {
     "Mot de passe enregistré.",
     "Mot de passe supprimé.",
     "Le mot de passe n'a pas pu être modifié.",
-    "Supprimer le mot de passe Web Admin\u00A0? Toute personne du réseau pourra alors de nouveau ouvrir Web Admin.",
-    "Oublié\u00A0? Supprimez-le sur l'écran sous Système > Sécurité.",
+    "Supprimer le mot de passe Web Admin\\u00A0? Toute personne du réseau pourra alors de nouveau ouvrir Web Admin.",
+    "Oublié\\u00A0? Supprimez-le sur l'écran sous Système > Sécurité.",
     "Connexion",
     "Mot de passe",
     "Se connecter",
@@ -2406,7 +2314,7 @@ static const Strings kStringsFr = {
     "Mot de passe incorrect.",
     "Réessayez dans %s s.",
     "Échec de la connexion. Veuillez réessayer.",
-    "Mot de passe oublié\u00A0? Supprimez-le sur l'écran sous Paramètres > Système > Sécurité.",
+    "Mot de passe oublié\\u00A0? Supprimez-le sur l'écran sous Paramètres > Système > Sécurité.",
     "Sécurité",
     "Activé",
     "Enregistré (masqué)",
@@ -2414,7 +2322,7 @@ static const Strings kStringsFr = {
     "Le mot de passe enregistré est masqué. Laissez le champ vide pour le conserver.",
     "Connecté",
     "Non connecté",
-    "Supprimer le mot de passe Web Admin\u00A0?",
+    "Supprimer le mot de passe Web Admin\\u00A0?",
     "Web Admin s'ouvrira ensuite sans mot de passe.",
     "Supprimer",
     "Annuler",
@@ -2479,10 +2387,10 @@ static const Strings kStringsFr = {
     "Autoriser",
     "Définissez-le maintenant dans Web Admin",
     "Configuration",
-    "Dissocier de Home Assistant\u00A0?",
+    "Dissocier de Home Assistant\\u00A0?",
     "Home Assistant reste déconnecté jusqu'au prochain appairage.",
     "Dissocier",
-    "Redémarrer le panneau\u00A0?",
+    "Redémarrer le panneau\\u00A0?",
     "Le panneau revient dans quelques secondes.",
     "Scannez pour ouvrir le projet. Une étoile l'aide à grandir.",
     "Choisissez un réseau ci-dessous",
@@ -2529,7 +2437,7 @@ static const Strings kStringsFr = {
     "Ouvrez cette adresse dans le navigateur de votre ordinateur pour ajouter vos tuiles.",
     "Définissez-y un mot de passe Web Admin.",
     "Définissez-y un mot de passe Web Admin, pour être seul à pouvoir modifier le panneau.",
-    "Quitter la configuration\u00A0?",
+    "Quitter la configuration\\u00A0?",
     "Vous pourrez la terminer plus tard dans %s › System › %s.",
     "Quitter",
     "Mise à jour",
@@ -2586,16 +2494,15 @@ static const Strings kStringsFr = {
     "Lumières",
     "Climat",
     "Scènes",
-    "Bienvenue\u00A0!\nGlissez\u00A0: pages",
+    "Bienvenue\\u00A0!\\nGlissez\\u00A0: pages",
     "Paysage",
     "Portrait",
-    "Ce dossier est verrouillé par un code PIN. Les pages n'ont pas de code PIN. Supprimer le verrouillage et l'afficher comme page\u00A0?",
+    "Ce dossier est verrouillé par un code PIN. Les pages n'ont pas de code PIN. Supprimer le verrouillage et l'afficher comme page\\u00A0?",
     "Pages enregistrées",
-    "%u dossiers n'ont pas de place dans cette disposition. Placez-les d'abord sous «\u00A0%s\u00A0».",
+    "%u dossiers n'ont pas de place dans cette disposition. Placez-les d'abord sous «\\u00A0%s\\u00A0».",
     "Les pages n'ont pas de code PIN.",
     "Pages",
-    "Le dossier contient encore des tuiles. Supprimez-le avec «\u00A0Supprimer\u00A0».",
-
+    "Le dossier contient encore des tuiles. Supprimez-le avec «\\u00A0Supprimer\\u00A0».",
     "Orientation",
     "Horizontale",
     "Verticale",
@@ -2610,7 +2517,7 @@ static const Strings kStringsFr = {
     "La médiathèque est indisponible",
     "Ce lecteur",
     "Tout lire",
-    "Premier jour de la semaine\u00A0:",
+    "Premier jour de la semaine\\u00A0:",
     "Système",
     "Aussi sur la tuile",
     "Volume",
@@ -2652,11 +2559,11 @@ static const Strings kStringsFr = {
     "Fin",
     "Au toucher",
     "Sombre après",
-"XiaoZhi AI",
-"Activé",
-"Désactivé",
-"Mot de déclenchement",
-"Jumelage",
+    "XiaoZhi AI",
+    "Activé",
+    "Désactivé",
+    "Mot de déclenchement",
+    "Jumelage",
 };
 
 static const LocaleProfile kLocaleDe = {
@@ -3491,7 +3398,7 @@ static const Strings kStringsPl = {
     "Wklej tylko na pusty kafelek",
     "Brak miejsca na ten kafelek",
     "Tego folderu nie można usunąć",
-    "Usunąć folder \"{name}\"?\n\nWszystkie kafelki w tym folderze zostaną usunięte, a kafelek folderu w folderze nadrzędnym zostanie usunięty.",
+    "Usunąć folder \\\"{name}\\\"?\\n\\nWszystkie kafelki w tym folderze zostaną usunięte, a kafelek folderu w folderze nadrzędnym zostanie usunięty.",
     "Folder usunięty",
     "Usunięcie nie powiodło się",
     "Nie znaleziono folderu",
@@ -3506,8 +3413,8 @@ static const Strings kStringsPl = {
     "Trwa import...",
     "Import zakończony!",
     "Importowanie: {done} z {total}",
-    "Import niemożliwy: \"{tile}\" nie mieści się w \"{folder}\". Nic nie zostało zmienione.",
-    "Import przerwany przy \"{tile}\" w \"{folder}\". Zaimportuj ponownie.",
+    "Import niemożliwy: \\\"{tile}\\\" nie mieści się w \\\"{folder}\\\". Nic nie zostało zmienione.",
+    "Import przerwany przy \\\"{tile}\\\" w \\\"{folder}\\\". Zaimportuj ponownie.",
     "Wygaszacz ekranu",
     "Kafelek nie pasuje w to miejsce",
     "Nie znaleziono prawidłowego układu",
@@ -3746,7 +3653,7 @@ static const Strings kStringsPl = {
     "Po restarcie",
     "Miejsca po przecinku",
     "Usuń przypisanie",
-    "Usunąć \"{name}\"?",
+    "Usunąć \\\"{name}\\\"?",
     "Brak przypisań lokalnych I/O.",
     "To urządzenie nie ma jeszcze zweryfikowanego konfigurowalnego profilu GPIO.",
     "Niezapisane zmiany",
@@ -4035,7 +3942,7 @@ static const Strings kStringsPl = {
     "Światła",
     "Klimat",
     "Sceny",
-    "Witaj!\nPrzesuń: inne strony",
+    "Witaj!\\nPrzesuń: inne strony",
     "Poziomo",
     "Pionowo",
     "Ten folder jest zablokowany kodem PIN. Strony nie mają kodu PIN. Usunąć blokadę i pokazać go jako stronę?",
@@ -4044,7 +3951,6 @@ static const Strings kStringsPl = {
     "Strony nie mają kodu PIN.",
     "Strony",
     "Folder nadal zawiera kafelki. Usuń go przyciskiem „Usuń”.",
-
     "Orientacja",
     "Pozioma",
     "Pionowa",
@@ -4345,7 +4251,7 @@ static const Strings kStringsCs = {
     "Vkládat lze pouze na prázdnou dlaždici",
     "Na tuto dlaždici zde není dost místa",
     "Tuto složku nelze odstranit",
-    "Odstranit složku „{name}“?\n\nVšechny dlaždice v této složce budou odstraněny a dlaždice složky v nadřazené složce bude odebrána.",
+    "Odstranit složku „{name}“?\\n\\nVšechny dlaždice v této složce budou odstraněny a dlaždice složky v nadřazené složce bude odebrána.",
     "Složka odstraněna",
     "Odstranění se nezdařilo",
     "Složka nebyla nalezena",
@@ -4889,7 +4795,7 @@ static const Strings kStringsCs = {
     "Světla",
     "Klima",
     "Scény",
-    "Vítejte!\nPřejetím listujte",
+    "Vítejte!\\nPřejetím listujte",
     "Na šířku",
     "Na výšku",
     "Tato složka je chráněna PINem. Stránky PIN nemají. Chcete zámek odstranit a zobrazit složku jako stránku?",
@@ -4898,7 +4804,6 @@ static const Strings kStringsCs = {
     "Stránky nemají PIN.",
     "Stránky",
     "Složka stále obsahuje dlaždice. Odstraňte ji pomocí „Odstranit“.",
-
     "Orientace",
     "Vodorovně",
     "Svisle",
@@ -5199,7 +5104,7 @@ static const Strings kStringsEs = {
     "Pega solo sobre un mosaico vacío",
     "No hay espacio suficiente para este mosaico aquí",
     "Esta carpeta no se puede eliminar",
-    "¿Eliminar la carpeta \"{name}\"?\n\nSe eliminarán todos los mosaicos de esta carpeta y el mosaico de la carpeta en la carpeta superior.",
+    "¿Eliminar la carpeta \\\"{name}\\\"?\\n\\nSe eliminarán todos los mosaicos de esta carpeta y el mosaico de la carpeta en la carpeta superior.",
     "Carpeta eliminada",
     "Error al eliminar",
     "Carpeta no encontrada",
@@ -5214,8 +5119,8 @@ static const Strings kStringsEs = {
     "Importando...",
     "¡Importación completada!",
     "Importando: {done} de {total}",
-    "No se puede importar: \"{tile}\" no cabe en \"{folder}\". No se ha cambiado nada.",
-    "La importación se detuvo en \"{tile}\" en \"{folder}\". Vuelve a importar.",
+    "No se puede importar: \\\"{tile}\\\" no cabe en \\\"{folder}\\\". No se ha cambiado nada.",
+    "La importación se detuvo en \\\"{tile}\\\" en \\\"{folder}\\\". Vuelve a importar.",
     "Salvapantallas",
     "El mosaico no cabe ahí",
     "No se encontró una disposición válida",
@@ -5454,7 +5359,7 @@ static const Strings kStringsEs = {
     "Tras reiniciar",
     "Decimales",
     "Quitar asignación",
-    "¿Quitar \"{name}\"?",
+    "¿Quitar \\\"{name}\\\"?",
     "No hay E/S local asignada.",
     "Este dispositivo aún no tiene un perfil de GPIO configurable verificado.",
     "Cambios sin guardar",
@@ -5743,7 +5648,7 @@ static const Strings kStringsEs = {
     "Luces",
     "Clima",
     "Escenas",
-    "¡Hola!\nDesliza: más páginas",
+    "¡Hola!\\nDesliza: más páginas",
     "Horizontal",
     "Vertical",
     "Esta carpeta está bloqueada con un PIN. Las páginas no tienen PIN. ¿Quitar el bloqueo y mostrarla como página?",
@@ -5752,7 +5657,6 @@ static const Strings kStringsEs = {
     "Las páginas no tienen PIN.",
     "Páginas",
     "La carpeta aún contiene mosaicos. Quítala con “Eliminar”.",
-
     "Orientación",
     "Horizontal",
     "Vertical",
@@ -6053,7 +5957,7 @@ static const Strings kStringsSk = {
     "Prilepiť možno iba na prázdnu dlaždicu",
     "Tu nie je dostatok miesta pre túto dlaždicu",
     "Tento priečinok nemožno vymazať",
-    "Odstrániť priečinok „{name}“?\n\nVšetky dlaždice v tomto priečinku budú vymazané a dlaždica priečinka v nadradenom priečinku bude odstránená.",
+    "Odstrániť priečinok „{name}“?\\n\\nVšetky dlaždice v tomto priečinku budú vymazané a dlaždica priečinka v nadradenom priečinku bude odstránená.",
     "Priečinok odstránený",
     "Odstránenie zlyhalo",
     "Priečinok sa nenašiel",
@@ -6597,7 +6501,7 @@ static const Strings kStringsSk = {
     "Svetlá",
     "Klíma",
     "Scény",
-    "Vitajte!\nPotiahnutím listujte",
+    "Vitajte!\\nPotiahnutím listujte",
     "Na šírku",
     "Na výšku",
     "Tento priečinok je zamknutý PIN kódom. Stránky nemajú PIN. Odstrániť zámok a zobraziť ho ako stránku?",
@@ -6606,7 +6510,6 @@ static const Strings kStringsSk = {
     "Stránky nemajú PIN.",
     "Stránky",
     "Priečinok stále obsahuje dlaždice. Odstráňte ho pomocou „Odstrániť“.",
-
     "Orientácia",
     "Vodorovne",
     "Zvislo",
@@ -6663,11 +6566,11 @@ static const Strings kStringsSk = {
     "Koniec",
     "Pri dotyku",
     "Stlmiť po",
-"XiaoZhi AI",
-"Zapnuté",
-"Vypnuté",
-"Slovo prebudenia",
-"Párovanie",
+    "XiaoZhi AI",
+    "Zapnuté",
+    "Vypnuté",
+    "Slovo prebudenia",
+    "Párovanie",
 };
 
 static const Strings kStringsRu = {
@@ -6774,10 +6677,8 @@ static const Strings kStringsRu = {
     "Авто (локализация)",
     "24 часа",
     "12 часов",
-
     "Дом",
     "Папка ",
-
     "Панель админа Waveshare",
     "Нажмите на плитку, чтобы изменить её. Плитки перетаскиваются мышью и меняют размер за угловой маркер. Выберите тип и настройте параметры.",
     "Удалить папку / вкладку",
@@ -6802,7 +6703,6 @@ static const Strings kStringsRu = {
     "Загружайте сюда только update.bin. factory.bin — только для первой прошивки.",
     "Выбрать файл",
     "Файл не выбран",
-
     "Подключено",
     "Отключено",
     "Wi-Fi",
@@ -6815,7 +6715,6 @@ static const Strings kStringsRu = {
     "MQTT не настроен",
     "Да",
     "Нет",
-
     "Хост MQTT / IP",
     "Порт",
     "Пользователь",
@@ -6833,11 +6732,8 @@ static const Strings kStringsRu = {
     "Конфиг Bridge сохранён",
     "Данные переданы через MQTT.",
     "Не удалось сохранить",
-
-
     "Экран",
     "Никогда",
-
     "Пусто",
     "Датчик",
     "Энергия",
@@ -6850,7 +6746,6 @@ static const Strings kStringsRu = {
     "Текст",
     "Настройки",
     "Назад",
-
     "Нет выбора",
     "Сущность датчика",
     "Единица",
@@ -6905,7 +6800,6 @@ static const Strings kStringsRu = {
     "Максимум 31 символ.",
     "Папка",
     "Сцена / Скрипт / Кнопка",
-
     "Сначала выберите плитку",
     "Плитка скопирована",
     "Нет скопированной плитки",
@@ -6916,7 +6810,7 @@ static const Strings kStringsRu = {
     "Вставлять только на пустую плитку",
     "Здесь недостаточно места",
     "Эту папку нельзя удалить",
-    "Удалить папку \"{name}\"?\n\nВсе плитки в этой папке будут удалены, а плитка папки в родительской папке — убрана.",
+    "Удалить папку \\\"{name}\\\"?\\n\\nВсе плитки в этой папке будут удалены, а плитка папки в родительской папке — убрана.",
     "Папка удалена",
     "Ошибка удаления",
     "Папка не найдена",
@@ -6931,8 +6825,8 @@ static const Strings kStringsRu = {
     "Идёт импорт...",
     "Импорт завершён!",
     "Импорт: {done} из {total}",
-    "Импорт невозможен: \"{tile}\" не помещается в \"{folder}\". Ничего не изменено.",
-    "Импорт прерван на \"{tile}\" в \"{folder}\". Повторите импорт.",
+    "Импорт невозможен: \\\"{tile}\\\" не помещается в \\\"{folder}\\\". Ничего не изменено.",
+    "Импорт прерван на \\\"{tile}\\\" в \\\"{folder}\\\". Повторите импорт.",
     "Заставка",
     "Плитка сюда не помещается",
     "Не найдено подходящего размещения",
@@ -6950,12 +6844,7 @@ static const Strings kStringsRu = {
     "Ожидание перезагрузки...",
     "Обновление установлено. Устройство перезагружается.",
     "Не удалось обновить прошивку",
-
     "Назад",
-
-
-
-
     "Обновления",
     "Проверка обновлений...",
     "Прошивка актуальна",
@@ -6965,9 +6854,7 @@ static const Strings kStringsRu = {
     "Загрузка обновления...",
     "Обновление не удалось",
     "Установлено! Перезапуск...",
-
     "Отключить",
-
     "Изображения",
     "Перемешать",
     "Фото",
@@ -7064,29 +6951,22 @@ static const Strings kStringsRu = {
     "Заставка сохранена!",
     "Не удалось сохранить заставку",
     "Не удалось загрузить заставку",
-
-
     "Настройки IP",
     "Выбран DHCP. Адрес будет назначен после сохранения и перезагрузки.",
     "Обязательно: статический IP, шлюз и маска. DNS необязателен. При отсутствии или недопустимости значения используется DHCP. Применяется после сохранения и перезагрузки.",
-
     "Админ-панель",
     "Слайд-шоу",
-
     "Тип подключения",
     "Тип подключения применяется после перезагрузки.",
     "Использовать статический IP",
-
     "Показать",
     "Скрыть",
-
     "Скачать журнал сбоев",
     "Открыть диагностику SD",
     "Сохранённый дамп памяти",
     "Скачать дамп",
     "Удалить дамп",
     "Дамп можно расшифровать на ПК с esp-coredump и ELF-файлом сборки для полной трассировки стека.",
-
     "Файлы",
     "Проверка...",
     "Обновить",
@@ -7100,20 +6980,16 @@ static const Strings kStringsRu = {
     "Изменён",
     "Размер",
     "Ещё не загружено.",
-
     "Перезапуск...",
-
     "Вкл.",
     "Выкл.",
     "Загрузка...",
-
     "Играет",
     "Пауза",
     "Простой",
     "Ожидание",
     "Выкл.",
     "Нет воспроизведения",
-
     "Камера / Изображение",
     "Готово",
     "Запрос к Bridge ...",
@@ -7136,7 +7012,7 @@ static const Strings kStringsRu = {
     "Буферизация ...",
     "Соединение завершено",
     "Ошибка HTTP %d",
-    "Видео только на Waveshare 8\"",
+    "Видео только на Waveshare 8\\\"",
     "Неизвестная камера",
     "Изображение недоступно",
     "URL Home Assistant недоступен",
@@ -7176,7 +7052,6 @@ static const Strings kStringsRu = {
     "Нет топика камеры",
     "Очередь MQTT полна",
     "Полный экран",
-
     "I/O",
     "Температура",
     "Имя",
@@ -7190,7 +7065,7 @@ static const Strings kStringsRu = {
     "После перезагрузки",
     "Знаки после запятой",
     "Удалить назначение",
-    "Удалить \"{name}\"?",
+    "Удалить \\\"{name}\\\"?",
     "Нет локальных назначений.",
     "У этого устройства пока нет проверенного профиля GPIO.",
     "Несохранённые изменения",
@@ -7214,7 +7089,6 @@ static const Strings kStringsRu = {
     "LED-лента",
     "Питание",
     "LED",
-
     "Защита PIN",
     "Скрыть плитку",
     "PIN",
@@ -7236,7 +7110,7 @@ static const Strings kStringsRu = {
     "Сначала освободите ячейку на главной, чтобы вернуть плитку настроек.",
     "PIN должен состоять из 4–8 цифр.",
     "Защитить папку PIN-кодом",
-        "PIN",
+    "PIN",
     "4–8 цифр",
     "Применить PIN",
     "PIN папки сохранён",
@@ -7480,7 +7354,7 @@ static const Strings kStringsRu = {
     "Свет",
     "Климат",
     "Сцены",
-    "Привет!\nЛистайте",
+    "Привет!\\nЛистайте",
     "Альбомная",
     "Портретная",
     "Папка защищена PIN. У страниц нет PIN. Снять блокировку и показать как страницу?",
@@ -7489,7 +7363,6 @@ static const Strings kStringsRu = {
     "У страниц нет PIN.",
     "Страницы",
     "Папка ещё содержит плитки. Удалите кнопкой «Удалить».",
-
     "Ориентация",
     "Горизонтально",
     "Вертикально",
@@ -7546,11 +7419,11 @@ static const Strings kStringsRu = {
     "Конец",
     "При касании",
     "Темно через",
-"XiaoZhi AI",
-"Включено",
-"Выключено",
-"Слово-активации",
-"Паринг",
+    "XiaoZhi AI",
+    "Включено",
+    "Выключено",
+    "Слово-активации",
+    "Паринг",
 };
 
 static const LocaleProfile kLocalePl = {
@@ -8222,10 +8095,8 @@ static const Strings kStringsIt = {
     "Auto (localizzazione)",
     "24 ore",
     "12 ore",
-
     "Casa",
     "Cartella ",
-
     "Pannello di amministrazione",
     "Fai clic su un riquadro per modificarlo. Trascinalo per spostarlo o usa l’angolo per ridimensionarlo. Scegli il tipo e configura le opzioni.",
     "Elimina cartella / scheda",
@@ -8250,7 +8121,6 @@ static const Strings kStringsIt = {
     "Carica qui solo update.bin. Il file factory.bin serve solo per la prima installazione.",
     "Scegli file",
     "Nessun file selezionato",
-
     "Connesso",
     "Disconnesso",
     "WiFi",
@@ -8263,7 +8133,6 @@ static const Strings kStringsIt = {
     "MQTT non configurato",
     "Sì",
     "No",
-
     "Host MQTT / IP",
     "Porta",
     "Nome utente",
@@ -8281,11 +8150,8 @@ static const Strings kStringsIt = {
     "Configurazione Bridge salvata",
     "Dati inviati tramite MQTT.",
     "Salvataggio non riuscito",
-
-
     "Schermo",
     "Mai",
-
     "Vuoto",
     "Sensore",
     "Energia",
@@ -8298,7 +8164,6 @@ static const Strings kStringsIt = {
     "Testo",
     "Impostazioni",
     "Indietro",
-
     "Nessuna selezione",
     "Entità sensore",
     "Unità",
@@ -8353,7 +8218,6 @@ static const Strings kStringsIt = {
     "Vengono memorizzati al massimo 31 caratteri.",
     "Cartella di destinazione",
     "Scena / Script / Pulsante",
-
     "Seleziona prima un riquadro",
     "Riquadro copiato",
     "Nessun riquadro copiato disponibile",
@@ -8364,7 +8228,7 @@ static const Strings kStringsIt = {
     "Incolla solo su un riquadro vuoto",
     "Spazio insufficiente per questo riquadro",
     "Questa cartella non può essere eliminata",
-    "Eliminare la cartella \"{name}\"?\n\nTutti i riquadri contenuti verranno eliminati e il riquadro della cartella sarà rimosso dalla cartella superiore.",
+    "Eliminare la cartella \\\"{name}\\\"?\\n\\nTutti i riquadri contenuti verranno eliminati e il riquadro della cartella sarà rimosso dalla cartella superiore.",
     "Cartella eliminata",
     "Eliminazione non riuscita",
     "Cartella non trovata",
@@ -8379,8 +8243,8 @@ static const Strings kStringsIt = {
     "Importazione in corso...",
     "Importazione completata!",
     "Importazione: {done} di {total}",
-    "Importazione impossibile: \"{tile}\" non entra in \"{folder}\". Nessuna modifica effettuata.",
-    "Importazione interrotta su \"{tile}\" in \"{folder}\". Riprova a importare.",
+    "Importazione impossibile: \\\"{tile}\\\" non entra in \\\"{folder}\\\". Nessuna modifica effettuata.",
+    "Importazione interrotta su \\\"{tile}\\\" in \\\"{folder}\\\". Riprova a importare.",
     "Salvaschermo",
     "Il riquadro non entra in questa posizione",
     "Nessuna disposizione valida trovata",
@@ -8398,13 +8262,7 @@ static const Strings kStringsIt = {
     "In attesa del riavvio...",
     "Aggiornamento installato correttamente. Il dispositivo si sta riavviando.",
     "Aggiornamento firmware non riuscito",
-
-    // On-device WiFi selection (Settings popup, see tab_settings.cpp)
     "Indietro",
-
-
-
-
     "Controlla aggiornamenti",
     "Ricerca aggiornamenti...",
     "Il firmware è aggiornato",
@@ -8414,9 +8272,7 @@ static const Strings kStringsIt = {
     "Download aggiornamento...",
     "Aggiornamento non riuscito",
     "Installato! Riavvio...",
-
     "Disconnetti",
-
     "Usa immagini",
     "Ordine casuale",
     "Immagini",
@@ -8513,29 +8369,22 @@ static const Strings kStringsIt = {
     "Salvaschermo salvato!",
     "Impossibile salvare il salvaschermo",
     "Impossibile caricare il salvaschermo",
-
-
     "Configurazione IP",
     "È selezionato DHCP. L'indirizzo viene assegnato automaticamente dopo il salvataggio e il riavvio.",
     "Obbligatori: IP statico, gateway e maschera di sottorete. Il DNS è facoltativo. Se un valore manca o non è valido, viene usato DHCP. Le modifiche si applicano dopo il salvataggio e il riavvio.",
-
     "Pannello di amministrazione",
     "Presentazione",
-
     "Tipo di connessione",
     "Il tipo di connessione viene applicato dopo il riavvio.",
     "Usa indirizzo IP statico",
-
     "Mostra",
     "Nascondi",
-
     "Scarica registro degli arresti anomali",
     "Apri diagnostica SD",
     "Core dump salvato",
     "Scarica core dump",
     "Elimina core dump",
     "Decodifica il core dump su un PC con esp-coredump e il file ELF della compilazione per ottenere la traccia completa dello stack.",
-
     "Gestione file",
     "Verifica in corso...",
     "Aggiorna",
@@ -8549,20 +8398,16 @@ static const Strings kStringsIt = {
     "Modificato",
     "Dimensione",
     "Non ancora caricato.",
-
     "Riavvio...",
-
     "Acceso",
     "Spento",
     "Caricamento...",
-
     "In riproduzione",
     "In pausa",
     "Inattivo",
     "Standby",
     "Spento",
     "Nessuna riproduzione",
-
     "Telecamera",
     "Pronto",
     "Richiesta alla Bridge...",
@@ -8590,7 +8435,6 @@ static const Strings kStringsIt = {
     "Immagine della telecamera non disponibile",
     "URL di Home Assistant non disponibile",
     "Configurazione del flusso video non riuscita",
-
     "Buffer di ingresso JPEG pieno",
     "In diretta",
     "Sincronizzato: %s",
@@ -8626,7 +8470,6 @@ static const Strings kStringsIt = {
     "Topic della telecamera mancante",
     "Coda MQTT piena",
     "Schermo intero",
-
     "I/O",
     "Temperatura",
     "Nome",
@@ -8640,7 +8483,7 @@ static const Strings kStringsIt = {
     "Dopo il riavvio",
     "Decimali",
     "Rimuovi assegnazione",
-    "Rimuovere \"{name}\"?",
+    "Rimuovere \\\"{name}\\\"?",
     "Nessun I/O locale assegnato.",
     "Questo dispositivo non dispone ancora di un profilo GPIO configurabile verificato.",
     "Modifiche non salvate",
@@ -8664,7 +8507,6 @@ static const Strings kStringsIt = {
     "Striscia LED",
     "Alimentatore",
     "LED",
-
     "Protezione PIN",
     "Nascondi riquadro",
     "PIN",
@@ -8686,7 +8528,7 @@ static const Strings kStringsIt = {
     "Libera prima una cella nella Home per ripristinare il riquadro Impostazioni.",
     "Il PIN deve contenere da 4 a 8 cifre.",
     "Proteggi questa cartella con un PIN",
-        "PIN",
+    "PIN",
     "Da 4 a 8 cifre",
     "Applica PIN",
     "PIN della cartella salvato",
@@ -8930,7 +8772,7 @@ static const Strings kStringsIt = {
     "Luci",
     "Clima",
     "Scene",
-    "Benvenuto!\nScorri per navigare",
+    "Benvenuto!\\nScorri per navigare",
     "Orizzontale",
     "Verticale",
     "Questa cartella è protetta da PIN. Le pagine non prevedono PIN. Rimuovere il blocco e mostrarla come pagina?",
@@ -8939,7 +8781,6 @@ static const Strings kStringsIt = {
     "Le pagine non prevedono PIN.",
     "Pagine",
     "La cartella contiene ancora riquadri. Eliminala tramite “Elimina”.",
-
     "Orientamento",
     "Orizzontale",
     "Verticale",
@@ -9265,7 +9106,7 @@ static const Strings kStringsZh = {
     "本地化",
     "截图与诊断",
     "创建并下载截图",
-    "保存到 microSD 卡的 /ui_screenshot.jpg，会覆盖已有文件。",
+    "允许从 HA 配置",
     "固件文件",
     "更新",
     "这里只上传 update.bin。factory.bin 仅用于首次刷机。",
@@ -9378,7 +9219,7 @@ static const Strings kStringsZh = {
     "只能粘贴到空磁贴上",
     "此处空间不足",
     "此文件夹无法删除",
-    "删除文件夹“{name}”？\n\n其中所有磁贴都会被删除，文件夹磁贴……",
+    "删除文件夹“{name}”？\\n\\n其中所有磁贴都会被删除，文件夹磁贴……",
     "文件夹已删除",
     "删除失败",
     "未找到文件夹",
@@ -9441,7 +9282,7 @@ static const Strings kStringsZh = {
     "磁贴阴影",
     "切换到其他磁贴类型前，请先选择至少一格的高度。",
     "磁贴边框",
-    "边缘滑动",
+    "滑动手势",
     "主题",
     "深色",
     "浅色",
@@ -9673,10 +9514,6 @@ static const Strings kStringsZh = {
     "麦克风圆点",
     "首页标题",
     "用面板语言命名",
-    "左",
-    "右",
-    "上",
-    "下",
     "出厂 PIN",
     "较长的出厂 PIN 可解锁设置和受保护文件夹。这是本地儿童锁……",
     "请先在首页腾出一格，才能恢复设置磁贴。",
@@ -9893,6 +9730,7 @@ static const Strings kStringsZh = {
     "点击打开",
     "弹窗",
     "全屏",
+    "弹窗与全屏",
     "填充",
     "填充",
     "颜色",
@@ -9925,7 +9763,7 @@ static const Strings kStringsZh = {
     "灯光",
     "空调",
     "场景",
-    "欢迎！\n滑动切换页面",
+    "欢迎！\\n滑动切换页面",
     "横屏",
     "竖屏",
     "此文件夹有 PIN 锁。页面没有 PIN。移除锁并显示为页面……",
@@ -9990,11 +9828,11 @@ static const Strings kStringsZh = {
     "结束",
     "触摸时",
     "多久后变暗",
-"小智AI",
-"已启用",
-"已禁用",
-"唤醒词",
-"配对",
+    "小智AI",
+    "已启用",
+    "已禁用",
+    "唤醒词",
+    "配对",
 };
 
 static const LanguageEntry kLanguages[] = {
